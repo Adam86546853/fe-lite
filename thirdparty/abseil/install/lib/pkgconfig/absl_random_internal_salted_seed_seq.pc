@@ -1,0 +1,12 @@
+prefix=/opt/homebrew/Cellar/abseil/20260107.1
+exec_prefix=${prefix}
+libdir=/opt/homebrew/Cellar/abseil/20260107.1/lib
+includedir=/opt/homebrew/Cellar/abseil/20260107.1/include
+
+Name: absl_random_internal_salted_seed_seq
+Description: Abseil random_internal_salted_seed_seq library
+URL: https://abseil.io/
+Version: 20260107
+Requires: absl_inlined_vector = 20260107, absl_optional = 20260107, absl_span = 20260107, absl_random_internal_seed_material = 20260107, absl_type_traits = 20260107
+Libs: -L${libdir}  
+Cflags: -I${includedir} -Wno-float-conversion -Wno-implicit-float-conversion -Wno-implicit-int-float-conversion -Wno-unknown-warning-option -Wno-unused-command-line-argument -DNOMINMAX

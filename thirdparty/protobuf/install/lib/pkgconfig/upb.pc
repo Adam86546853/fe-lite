@@ -1,0 +1,10 @@
+prefix=/opt/homebrew/Cellar/protobuf/34.1
+exec_prefix=/opt/homebrew/Cellar/protobuf/34.1
+libdir=/opt/homebrew/Cellar/protobuf/34.1/lib
+includedir=/opt/homebrew/Cellar/protobuf/34.1/include
+
+Name: Protocol Buffers
+Description: Google's Data Interchange Format
+Version: 34.1.0
+Libs: -L${libdir} -lupb 
+Cflags: -I${includedir}

@@ -1,0 +1,12 @@
+prefix=/opt/homebrew/Cellar/abseil/20260107.1
+exec_prefix=${prefix}
+libdir=/opt/homebrew/Cellar/abseil/20260107.1/lib
+includedir=/opt/homebrew/Cellar/abseil/20260107.1/include
+
+Name: absl_charset
+Description: Abseil charset library
+URL: https://abseil.io/
+Version: 20260107
+Requires: absl_config = 20260107, absl_string_view = 20260107
+Libs: -L${libdir}  
+Cflags: -I${includedir} -Wno-float-conversion -Wno-implicit-float-conversion -Wno-implicit-int-float-conversion -Wno-unknown-warning-option -Wno-unused-command-line-argument -DNOMINMAX

@@ -1,0 +1,47 @@
+syntax = "proto3";
+
+package fe_lite.pb;
+
+// 请求上下文特征。
+message ContextFeature {
+  string req_id = 1;
+  int64 event_time = 2;
+  int32 traffic_type = 3;
+  string query = 4;
+}
+
+// 用户侧序列特征，保存在 FeRequest 内，可在所有广告样本间复用。
+message UserFeature {
+  repeated int64 app_id = 1;
+  repeated int64 event_time = 2;
+  repeated UserBehaviorDetail behavior_detail = 3;
+}
+
+// 用户行为明细，可作为 repeated message 输入给 seq_truncate。
+message UserBehaviorDetail {
+  int64 click_id = 1;
+  int64 item_id = 2;
+  int64 event_time = 3;
+}
+
+// 单个待打分广告/物品。
+message UserActionItem {
+  int64 item_id = 1;
+  int64 ad_group_id = 2;
+  int64 creative_id = 3;
+  int32 click = 4;
+  int64 event_time = 5;
+}
+
+// 保存本次请求内的 N 个待打分广告。
+message UserAction {
+  repeated UserActionItem user_action_item_info = 1;
+}
+
+// FeRequest 保存 context + 用户侧特征 + 本次待打分广告列表。
+message FeRequest {
+  string version = 1;
+  ContextFeature context = 2;
+  UserFeature user_feature = 3;
+  UserAction user_action = 4;
+}

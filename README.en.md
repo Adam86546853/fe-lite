@@ -1,5 +1,7 @@
 # FE Lite
 
+Language: English | [中文](README.zh-CN.md)
+
 FE Lite is a lightweight C++ feature extraction framework for online ad ranking and offline sample generation.
 
 Its goal is to describe feature dependencies and operator execution with XML, expand one `FeRequest` into multiple `{user, item, label}` samples, and allow custom feature operators to be packaged as shared libraries for production serving.

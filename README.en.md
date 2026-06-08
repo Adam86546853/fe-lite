@@ -1,6 +1,6 @@
 # FE Lite
 
-Language: English | [中文](README.zh-CN.md)
+Language: English | [中文](README.md)
 
 FE Lite is a lightweight C++ feature extraction framework for online ad ranking and offline sample generation.
 
